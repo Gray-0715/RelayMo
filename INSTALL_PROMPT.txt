@@ -1,0 +1,7 @@
+Install this bundled `send-to-phone` global agent skill on this PC:
+
+1. Extract the `send-to-phone/` folder from this zip into my global/shared agent skills directory (e.g. `~/.agents/skills/send-to-phone`, and make sure it is linked/visible to T3 Code, Antigravity, and Codex just like my other global skills).
+2. Keep the included `.env` (already configured with my `@RelayMo_Bot` token, `TG_CHAT_ID`, `GDRIVE_LOCAL_DIR`, and `GDRIVE_FOLDER_URL`), `scripts/send_to_phone.py`, `SKILL.md`, and `.gitignore`.
+3. Check that my Google Drive for Desktop `RelayMo` sync folder exists at `G:\My Drive\RelayMo`. If Google Drive mounted under a different drive letter on this PC, find `My Drive\RelayMo` and update `GDRIVE_LOCAL_DIR` in `.env` to match.
+4. Update the hardcoded user path inside `SKILL.md` to match this PC's actual absolute path to `scripts/send_to_phone.py`.
+5. Run a quick live test sending "RelayMo is live on my new PC!" via `scripts/send_to_phone.py --text "RelayMo is live on my new PC!"` and confirm `"ok": true`.
