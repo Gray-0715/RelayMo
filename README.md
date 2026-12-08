@@ -1,6 +1,13 @@
 # RelayMo
 
-A zero-dependency Python CLI and AI agent skill for relaying text messages, build artifacts, and files directly from your desktop or coding agent to your phone via Telegram.
+**In simple words:** RelayMo lets your computer or AI agent send messages and finished files straight to your phone on Telegram.
+
+Whether you're working with an AI agent from a text prompt to a full app build, report, or 3D design, you don't have to sit at your desk waiting or manually email files to yourself. Just tell your agent *"send this to my phone"* (or run one quick command), and RelayMo delivers it to your Telegram chat in seconds.
+
+### What it does (and doesn't do)
+- **What it does:** Delivers text messages, links, images, `.apk` builds, `.pdf` reports, `.zip` archives, `.stl` files, and other outputs from your PC or AI agent directly to your phone.
+- **What it doesn't do:** RelayMo is a delivery bridge, not a design or file-parsing tool—it doesn't read, preview, or understand `.stl` or design files itself, it simply sends them to you cleanly.
+- **Big files handled automatically:** Files up to 50 MB go straight into Telegram. Anything larger than 50 MB is automatically copied to your Google Drive sync folder, and RelayMo sends you a Telegram message with the link.
 
 ## Key Features
 
