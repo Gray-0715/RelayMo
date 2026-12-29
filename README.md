@@ -1,7 +1,7 @@
 # RelayMo
 
 <p align="center">
-  <img src="docs/relaymo-cli.png" alt="RelayMo CLI help and usage output" width="760" />
+  <img src="docs/relaymo.webp" alt="RelayMo CLI help and usage output" width="760" />
 </p>
 
 **In plain English:** A lightweight helper that sends text messages and finished files (APKs, PDFs, images, STLs, zips) straight from your PC or AI agent to your phone on Telegram.
